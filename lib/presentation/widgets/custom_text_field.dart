@@ -18,9 +18,9 @@ class CustomTextField extends StatelessWidget {
       obscureText: obscureText,
       decoration: InputDecoration(
         labelText: labelText,
-        border: OutlineInputBorder()
+        border: OutlineInputBorder(),
       ),
-      onChanged: onChanged
+      onChanged: onChanged,
     );
   }
 }

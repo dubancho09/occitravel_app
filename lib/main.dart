@@ -1,12 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:occi_travel_app/config/app_router.dart';
+import 'package:occi_travel_app/presentation/providers/auth/login_form_provider.dart';
+import 'package:provider/provider.dart';
 
 void main() => runApp(
-  GestureDetector(
-    onTap: () {
-       FocusManager.instance.primaryFocus?.unfocus();
-    },
-    child: const MyApp()
+  MultiProvider(
+    providers: [
+      ChangeNotifierProvider(create: (_) => LoginFormProvider()),
+    ],
+    child: GestureDetector(
+      onTap: () {
+         FocusManager.instance.primaryFocus?.unfocus();
+      },
+      child: const MyApp()
+    ),
   )
 );
 
